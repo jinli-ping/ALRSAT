@@ -1,16 +1,20 @@
 # 📋 ALRSAT — AI物流科技企业风险自评工具
 
 <p align="center">
+  <b>English</b> | 中文
+</p>
+
+> **ALRSAT** is a structured risk self-assessment tool for AI-driven logistics enterprises. Built on COSO (2017), ISO 31000 (2018), and an improved FMEA-C methodology. 5 risk dimensions · 15 assessment items · reverse scoring · radar chart · tiered recommendations.
+>
+> **Live:** [jinli-ping.github.io/ALRSAT](https://jinli-ping.github.io/ALRSAT/) · **Server:** [jinli.pythonanywhere.com](https://jinli.pythonanywhere.com)
+>
+> Hubei University of Education · School of Economics and Management | CYDF XH-202626
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-active-success" alt="Status">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
   <img src="https://img.shields.io/badge/Python-3.12-blue" alt="Python">
   <img src="https://img.shields.io/badge/framework-Flask%20%7C%20Chart.js-orange" alt="Framework">
-</p>
-
-<p align="center">
-  <b>AI-Logistics Risk Self-Assessment Tool</b><br>
-  面向AI物流科技企业的结构化风险自评工具 · 15题 · 5维度 · 一键出报告<br>
-  <sub>湖北第二师范学院 · 经济与管理学院 | 中国青少年发展基金会 XH-202626</sub>
 </p>
 
 ---
