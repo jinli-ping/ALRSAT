@@ -114,9 +114,13 @@ python app.py
 
 ## 📚 理论基础
 
-基于 [COSO (2017) 企业风险管理框架](https://www.coso.org) 和 [ISO 31000:2018 风险管理指南](https://www.iso.org/standard/65694.html)，引入改进 **FMEA-C**（Failure Mode and Effects Analysis — Complexity-weighted）方法，将定性风险判断转化为可量化、可比较、可追踪的结构化自评工具。
+本工具基于以下国际风险管理标准：
 
-> 参考论文：龙照平《科创企业特有风险识别与管理工具研究》
+- **[COSO (2017)](https://www.coso.org)** — 企业风险管理整合框架，全球上市公司风控合规的事实标准
+- **[ISO 31000:2018](https://www.iso.org/standard/65694.html)** — 风险管理指南，适用于任何类型、规模的组织
+- **FMEA-C** — 在传统失效模式与影响分析（FMEA）基础上引入场景复杂度权重，将定性判断转化为可量化、可比较的结构化评分
+
+> 五维风险框架和 15 项评估指标针对 AI 物流科技企业做了行业适配——每条题目对应真实的合规风险敞口。
 
 ---
 
@@ -133,9 +137,7 @@ python app.py
 
 如果这个工具对你有用，给个 **Star** ⭐ 就是最好的鼓励。
 
-**作者：** [jinli-ping](https://github.com/jinli-ping)  
-**机构：** 湖北第二师范学院 · 经济与管理学院  
-**基金：** 中国青少年发展基金会 XH-202626
+**作者：** [jinli-ping](https://github.com/jinli-ping) · 湖北第二师范学院 · 经济与管理学院
 
 ---
 
