@@ -133,6 +133,16 @@ python app.py
 
 ---
 
+## 🔗 相关项目
+
+| 工具 | 定位 | 链接 |
+|------|------|------|
+| **LogisticsOps** | 物流运营小助手 — 订单分析 · 库存预警 · 供应商评分 | [GitHub](https://github.com/jinli-ping/LogisticsOps) · [在线体验](https://jinli.pythonanywhere.com/logistics) |
+
+两个工具互补，覆盖「风险管控」+「日常运营」完整链路。
+
+---
+
 ## ⭐ 支持项目
 
 如果这个工具对你有用，给个 **Star** ⭐ 就是最好的鼓励。
